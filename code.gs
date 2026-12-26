@@ -9,7 +9,7 @@
  * - wish
  */
 
-const SPREADSHEET_ID = "1DdkP3nwt1Pxm-rFM8BGOLsQVxaQkcGfCMA0Di8IYNuA";
+const SPREADSHEET_ID = "YOUR_SPREADSHEET_ID";
 const RSVP_SHEET_NAME = "rsvp";
 const WISH_SHEET_NAME = "wish";
 
